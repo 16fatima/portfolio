@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Fatimata Diakhoumpa — Data, Big Data & Intelligence Artificielle." />
+  <title>Fatimata Diakhoumpa | Data & IA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#home">FD.</a>
+      <div class="nav-links">
+        <a href="#about">À propos</a>
+        <a href="#experience">Expériences</a>
+        <a href="#projects">Projets</a>
+        <a href="#education">Formation</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">DATA • BIG DATA • IA</p>
+        <h1>Fatimata<br><span>Diakhoumpa</span></h1>
+        <p class="hero-text">
+          Ingénieure spécialisée en Big Data & Intelligence Artificielle, je travaille sur des problématiques
+          de Data Engineering, RAG, Business Intelligence et Machine Learning.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Voir mes projets</a>
+          <a class="btn secondary" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="profile.jpg" alt="Portrait professionnel de Fatimata Diakhoumpa" />
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container">
+        <p class="section-kicker">PROFIL</p>
+        <h2>À propos</h2>
+        <p class="lead">
+          Mon parcours relie la donnée, le développement et l’intelligence artificielle.
+          J’aime transformer des problématiques métiers en solutions techniques concrètes :
+          pipelines de données, tableaux de bord, modèles de Machine Learning et systèmes RAG.
+        </p>
+        <div class="skills">
+          <span>Python</span><span>SQL</span><span>PySpark</span><span>Hadoop</span>
+          <span>Power BI</span><span>Machine Learning</span><span>RAG / LLM</span>
+          <span>FastAPI</span><span>MongoDB</span><span>Neo4j</span><span>Docker</span><span>Git</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience">
+      <p class="section-kicker">PARCOURS</p>
+      <h2>Expériences</h2>
+
+      <article class="card featured">
+        <div class="card-head">
+          <div>
+            <p class="meta">2026 • Lattes / Montpellier, France</p>
+            <h3>Stage Ingénieur — Data & IA / RAG</h3>
+            <p class="company">Schneider Electric</p>
+          </div>
+          <span class="badge">Stage actuel</span>
+        </div>
+        <ul>
+          <li>Contribution à <strong>Ragmind</strong>, une solution interne de recherche augmentée par génération sur des documents d’entreprise.</li>
+          <li>Travail sur la <strong>temporalité et le versioning documentaire</strong> afin de privilégier les bonnes versions et limiter les réponses obsolètes.</li>
+          <li>Analyse du pipeline RAG : ingestion de sources, extraction, chunking, indexation vectorielle, recherche et génération de réponses.</li>
+          <li>Participation à l’amélioration de cas d’usage Data & IA dans un environnement industriel.</li>
+        </ul>
+        <p class="stack"><strong>Environnement :</strong> RAG, LLM, Python, recherche vectorielle, Git, APIs, documentation technique.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <p class="meta">Juil. – Sept. 2025 • Dakar, Sénégal</p>
+            <h3>Stagiaire Data & Business Intelligence</h3>
+            <p class="company">Sonatel — Orange Sénégal</p>
+          </div>
+        </div>
+        <ul>
+          <li>Conception et automatisation de dashboards Power BI pour la segmentation client et le suivi des promotions.</li>
+          <li>Extraction de données via HQL/Hadoop, préparation avec Power Query et création de KPI avec DAX.</li>
+          <li>Veille concurrentielle automatisée par web scraping Python et clustering des offres selon leur stratégie tarifaire.</li>
+        </ul>
+        <p class="stack"><strong>Environnement :</strong> Power BI, DAX, Power Query, Python, HQL, Hadoop, Machine Learning.</p>
+      </article>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <p class="section-kicker">RÉALISATIONS</p>
+        <h2>Projets sélectionnés</h2>
+        <div class="grid">
+          <article class="project">
+            <h3>GOCOD — Backend & NoSQL</h3>
+            <p>Développement de services backend avec FastAPI, MongoDB et Neo4j, authentification, CRUD, tests automatisés et environnement Docker.</p>
+            <p class="stack">Python • FastAPI • MongoDB • Neo4j • Docker • GitHub Actions</p>
+          </article>
+          <article class="project">
+            <h3>GFS — IA appliquée à la finance</h3>
+            <p>Solution d’aide à la décision : traitement de données comptables, calculs de solvabilité, scénarios de crédit et exploration de modèles IA.</p>
+            <p class="stack">Python • Machine Learning • LLM • Analyse financière</p>
+          </article>
+          <article class="project">
+            <h3>RFID — Prédiction d’erreurs logistiques</h3>
+            <p>Prétraitement de données RFID et comparaison de modèles supervisés pour détecter les erreurs de préparation de commandes.</p>
+            <p class="stack">Python • Scikit-learn • SVM • Random Forest • LSTM</p>
+          </article>
+          <article class="project">
+            <h3>Reconnaissance de références juridiques</h3>
+            <p>Extraction automatique de références légales depuis des documents HTML OCRisés, enrichissement via API et balisage des références.</p>
+            <p class="stack">NLP • Regex • HTML • API • OCR</p>
+          </article>
+          <article class="project">
+            <h3>Comparateur de prix</h3>
+            <p>Scraping multi-sites, stockage MySQL conteneurisé et interface web permettant d’identifier le prix le plus bas par article.</p>
+            <p class="stack">Scrapy • MySQL • Docker Compose • HTML/CSS</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="section-kicker">FORMATION</p>
+      <h2>Formation</h2>
+      <div class="timeline">
+        <article>
+          <span>2026 –</span>
+          <div>
+            <h3>Mastère Développement Big Data & Intelligence Artificielle</h3>
+            <p>IPSSI</p>
+          </div>
+        </article>
+        <article>
+          <span>2023 – 2026</span>
+          <div>
+            <h3>Cycle ingénieur — Big Data pour la transformation numérique</h3>
+            <p>ESIGELEC</p>
+          </div>
+        </article>
+        <article>
+          <span>2021 – 2023</span>
+          <div>
+            <h3>Classes préparatoires scientifiques</h3>
+            <p>ESMT</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="section-kicker">CONTACT</p>
+        <h2>Échangeons</h2>
+        <p>Pour une opportunité Data / IA ou une collaboration, vous pouvez me contacter directement.</p>
+        <div class="contact-links">
+          <a href="mailto:fatimata.diakhoumpa@groupe-esigelec.org">Email</a>
+          <a href="https://www.linkedin.com/in/fatimata-diakhoumpa-74b20a26a/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Fatimata Diakhoumpa</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
